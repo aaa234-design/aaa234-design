@@ -1,0 +1,16 @@
+{
+  "name": "Hussain Abbas | Educator, Creator & Technology",
+  "short_name": "Hussain Abbas",
+  "start_url": "/aaa234-design/",
+  "scope": "/aaa234-design/",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#f7f9fc",
+  "icons": [
+    {
+      "src": "/aaa234-design/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
