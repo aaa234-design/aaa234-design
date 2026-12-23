@@ -12,6 +12,13 @@ if(toggle&&nav){
     toggle.setAttribute('aria-expanded','false');
     toggle.setAttribute('aria-label','Open navigation');
   }));
+  document.addEventListener('pointerdown',event=>{
+    if(!nav.contains(event.target)&&!toggle.contains(event.target)){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','Open navigation');
+    }
+  });
   document.addEventListener('keydown',event=>{
     if(event.key==='Escape'){
       nav.classList.remove('open');
